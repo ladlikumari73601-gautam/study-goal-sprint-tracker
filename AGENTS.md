@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## StudySprint architecture
+- Keep the TanStack Start single-page app at `/`; pure calendar-day study calculations live in `src/lib/study.ts` so date and confidence rules can be tested independently.
+- The study coach uses deterministic study-data suggestions, not a remote model, because this school project requires no API keys.
